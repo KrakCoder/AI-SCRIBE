@@ -1,0 +1,6 @@
+streamlit
+assemblyai
+google-generativeai
+python-dotenv
+reportlab
+markdown2
